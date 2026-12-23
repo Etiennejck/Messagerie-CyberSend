@@ -1,37 +1,36 @@
 {
-  "generatedAt": "2026-12-22T12:45:51.020Z",
+  "generatedAt": "2026-12-23T12:23:29.642Z",
   "total": 58,
   "reachable": 47,
-  "changed": 40,
+  "changed": 42,
   "schedule": "daily",
   "sources": [
     {
       "url": "https://www.urbansessions.be/program",
       "host": "urbansessions.be",
       "ok": false,
-      "status": 0,
-      "hash": "adc24ea96eac01ac",
-      "changed": false,
-      "error": "AbortError",
-      "checkedAt": "2026-12-22T12:45:23.626Z"
+      "status": 429,
+      "hash": "33bdf795867c7a2e",
+      "changed": true,
+      "checkedAt": "2026-12-23T12:22:59.140Z"
     },
     {
       "url": "https://bbv-inside.de/events/redhawks-cup-2026/",
       "host": "bbv-inside.de",
       "ok": true,
       "status": 200,
-      "hash": "a1ebaac88006b2f5",
+      "hash": "bd04367f92634694",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:08.155Z"
+      "checkedAt": "2026-12-23T12:22:59.761Z"
     },
     {
       "url": "https://www.basketball-bund.de/minifestivals/",
       "host": "basketball-bund.de",
       "ok": true,
       "status": 200,
-      "hash": "6848b4bbdaacba6a",
+      "hash": "f165cd0c3211b5ce",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:06.769Z"
+      "checkedAt": "2026-12-23T12:22:59.426Z"
     },
     {
       "url": "https://ruhrbaskets-ob.de/rubacup.html",
@@ -40,34 +39,34 @@
       "status": 200,
       "hash": "f09d01d318fe1350",
       "changed": false,
-      "checkedAt": "2026-12-22T12:45:06.942Z"
+      "checkedAt": "2026-12-23T12:22:59.473Z"
     },
     {
       "url": "https://www.awbb.be/news/bcp-2026/",
       "host": "awbb.be",
       "ok": true,
       "status": 200,
-      "hash": "775a5b41f38f9c2c",
+      "hash": "55d4d88eafaa6ea8",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:09.137Z"
+      "checkedAt": "2026-12-23T12:23:01.098Z"
     },
     {
       "url": "https://phantomsboom.be/phantoms-3x3-tornooi/",
       "host": "phantomsboom.be",
       "ok": true,
       "status": 200,
-      "hash": "3ee343a29c88eafe",
+      "hash": "0206b9c79ffbe762",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:08.540Z"
+      "checkedAt": "2026-12-23T12:23:00.649Z"
     },
     {
       "url": "https://www.cpnamur.be/news/supers-coupes-de-lavenir/",
       "host": "cpnamur.be",
       "ok": true,
       "status": 200,
-      "hash": "d3f349ecf6782a1f",
+      "hash": "ba71941eb3931f3d",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:08.177Z"
+      "checkedAt": "2026-12-23T12:23:00.364Z"
     },
     {
       "url": "https://hnbt.nl/",
@@ -75,62 +74,62 @@
       "ok": true,
       "status": 200,
       "hash": "3c29951e351d8831",
-      "changed": true,
-      "checkedAt": "2026-12-22T12:45:07.517Z"
+      "changed": false,
+      "checkedAt": "2026-12-23T12:22:59.752Z"
     },
     {
       "url": "https://basketball.nl/2026/03/24/wedstrijdprogramma-open-njk-v12-2026-bekend/",
       "host": "basketball.nl",
       "ok": true,
       "status": 200,
-      "hash": "528496cc6354bcbf",
+      "hash": "a48fdb94d2553fed",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:24.860Z"
+      "checkedAt": "2026-12-23T12:23:02.235Z"
     },
     {
       "url": "https://www.funcup.fun/",
       "host": "funcup.fun",
       "ok": true,
       "status": 200,
-      "hash": "15fc5bb59730d3b3",
+      "hash": "3942880532cf2606",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:24.600Z"
+      "checkedAt": "2026-12-23T12:23:01.955Z"
     },
     {
       "url": "https://tvb-web.de/abteilungen/basketball/bb-news/1245-summer-cup",
       "host": "tvb-web.de",
       "ok": true,
       "status": 200,
-      "hash": "52491db7a0ba3310",
+      "hash": "17cd8b02e9a84922",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:24.932Z"
+      "checkedAt": "2026-12-23T12:23:02.344Z"
     },
     {
       "url": "https://www.bvsh.de/index.php/3x3/1183-itzebasket-2026",
       "host": "bvsh.de",
       "ok": true,
       "status": 200,
-      "hash": "99e30d151ba6f37b",
+      "hash": "07969828c92d96f7",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:24.993Z"
+      "checkedAt": "2026-12-23T12:23:02.681Z"
     },
     {
       "url": "https://www.helloasso.com/associations/caen-nord-basket/boutiques/2026-inscriptions-au-tournoi-jeunes-du-caen-nord-basket-2",
       "host": "helloasso.com",
       "ok": false,
       "status": 403,
-      "hash": "01de093c0c2fe40e",
+      "hash": "02fe8271ee5b3702",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:24.001Z"
+      "checkedAt": "2026-12-23T12:23:01.603Z"
     },
     {
       "url": "https://www.linselles.fr/agenda/tournoi-u13-masculins/",
       "host": "linselles.fr",
       "ok": false,
       "status": 404,
-      "hash": "39e0fe364955dd05",
+      "hash": "0cceae4293112007",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:27.166Z"
+      "checkedAt": "2026-12-23T12:23:05.248Z"
     },
     {
       "url": "https://ville-loison-sous-lens.fr/agenda/evenement/139",
@@ -139,25 +138,25 @@
       "status": 200,
       "hash": "1afa46098e1ce398",
       "changed": false,
-      "checkedAt": "2026-12-22T12:45:25.173Z"
+      "checkedAt": "2026-12-23T12:23:02.769Z"
     },
     {
       "url": "https://www.awbb.be/news/3x3masters/",
       "host": "awbb.be",
       "ok": true,
       "status": 200,
-      "hash": "8832b3cdfe7d0af1",
+      "hash": "35ef182a7930e904",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:26.839Z"
+      "checkedAt": "2026-12-23T12:23:03.205Z"
     },
     {
       "url": "https://www.awbb.be/news/challengeu122026/",
       "host": "awbb.be",
       "ok": true,
       "status": 200,
-      "hash": "7e7fbb058c74c8f8",
+      "hash": "3d2ade1d07ce34b8",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:29.148Z"
+      "checkedAt": "2026-12-23T12:23:07.045Z"
     },
     {
       "url": "https://www.basketbal.vlaanderen/activiteiten/bruges-international-basketball-trophy",
@@ -166,7 +165,7 @@
       "status": 200,
       "hash": "ce119fe1a5d71245",
       "changed": false,
-      "checkedAt": "2026-12-22T12:45:28.796Z"
+      "checkedAt": "2026-12-23T12:23:07.404Z"
     },
     {
       "url": "https://www.basketbal.vlaanderen/activiteiten/3x3-tornooi-duffel26",
@@ -175,7 +174,7 @@
       "status": 200,
       "hash": "c7d56354b0e420bb",
       "changed": false,
-      "checkedAt": "2026-12-22T12:45:28.803Z"
+      "checkedAt": "2026-12-23T12:23:07.435Z"
     },
     {
       "url": "https://www.awbb.be/wp-content/uploads/2026/04/awdptarb260412.pdf",
@@ -184,7 +183,7 @@
       "status": 200,
       "hash": "7a956d7e8ad1d324",
       "changed": false,
-      "checkedAt": "2026-12-22T12:45:29.226Z"
+      "checkedAt": "2026-12-23T12:23:07.718Z"
     },
     {
       "url": "https://www.awbb.be/wp-content/uploads/2025/10/awcplu250918.pdf",
@@ -193,7 +192,7 @@
       "status": 200,
       "hash": "083999fc4092c43a",
       "changed": false,
-      "checkedAt": "2026-12-22T12:45:29.941Z"
+      "checkedAt": "2026-12-23T12:23:08.387Z"
     },
     {
       "url": "https://www.basketbal.vlaanderen/competitiegerelateerde-events/provinciale-bekerfinales/bekervanantwerpen",
@@ -202,7 +201,7 @@
       "status": 200,
       "hash": "e0dea00153f9b05c",
       "changed": false,
-      "checkedAt": "2026-12-22T12:45:29.096Z"
+      "checkedAt": "2026-12-23T12:23:07.429Z"
     },
     {
       "url": "https://www.mercuriusbbc.be/activiteiten",
@@ -210,35 +209,35 @@
       "ok": true,
       "status": 200,
       "hash": "a5756b591b36789e",
-      "changed": true,
-      "checkedAt": "2026-12-22T12:45:28.932Z"
+      "changed": false,
+      "checkedAt": "2026-12-23T12:23:08.403Z"
     },
     {
       "url": "https://www.linselles.fr/agenda/tournoi-u11-masculins/",
       "host": "linselles.fr",
       "ok": false,
       "status": 404,
-      "hash": "39e0fe364955dd05",
+      "hash": "0cceae4293112007",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:28.808Z"
+      "checkedAt": "2026-12-23T12:23:08.124Z"
     },
     {
       "url": "https://www.hautsdefrancebasketball.org/commission-sportive/finales-regionales-2026/",
       "host": "hautsdefrancebasketball.org",
       "ok": true,
       "status": 200,
-      "hash": "587972214332ba71",
+      "hash": "d9e3c0df43a83707",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:33.384Z"
+      "checkedAt": "2026-12-23T12:23:09.414Z"
     },
     {
       "url": "https://www.bourbourg.fr/vivre-a-bourbourg/vie-associative-sports-et-loisirs/les-grands-evenements/",
       "host": "bourbourg.fr",
       "ok": true,
       "status": 200,
-      "hash": "152a938cbec07928",
+      "hash": "dc8ad814e2663757",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:31.191Z"
+      "checkedAt": "2026-12-23T12:23:09.401Z"
     },
     {
       "url": "https://fufubasket.org/wp-content/uploads/2025/09/AG_Ordinaire_BAS_Furdenheim_2025-1.pdf",
@@ -247,16 +246,16 @@
       "status": 200,
       "hash": "3afad4c5f971dde3",
       "changed": false,
-      "checkedAt": "2026-12-22T12:45:31.890Z"
+      "checkedAt": "2026-12-23T12:23:09.949Z"
     },
     {
       "url": "https://fufubasket.org/tag/fit/",
       "host": "fufubasket.org",
       "ok": true,
       "status": 200,
-      "hash": "c61299f93e083b19",
+      "hash": "271a6c5dc7d14206",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:31.362Z"
+      "checkedAt": "2026-12-23T12:23:09.568Z"
     },
     {
       "url": "https://www.basketbal.vlaanderen/nieuws/184-ploegen-uit-19-landen-op-ion-x-mas-tournament-in-kortrijk-en-omstreken",
@@ -265,25 +264,25 @@
       "status": 200,
       "hash": "15e8fd720caf6f09",
       "changed": false,
-      "checkedAt": "2026-12-22T12:45:30.385Z"
+      "checkedAt": "2026-12-23T12:23:08.756Z"
     },
     {
       "url": "https://torneignord.com/es/",
       "host": "torneignord.com",
       "ok": true,
       "status": 200,
-      "hash": "65555670d3db51c9",
+      "hash": "d6209d386ac65a9f",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:35.802Z"
+      "checkedAt": "2026-12-23T12:23:13.695Z"
     },
     {
       "url": "https://clmpress.com/n/2026/06/la-roda-reunira-a-14-equipos-de-seis-paises-en-la-28-edicion-del-torneo-internacional-la-roda-u12-future-stars/",
       "host": "clmpress.com",
       "ok": true,
       "status": 200,
-      "hash": "38a3a8fcd23e5696",
+      "hash": "f45b0fe71eed9afd",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:36.147Z"
+      "checkedAt": "2026-12-23T12:23:10.112Z"
     },
     {
       "url": "https://www.europacebasket.fr/",
@@ -292,7 +291,7 @@
       "status": 200,
       "hash": "cf9f6991cf4846ac",
       "changed": false,
-      "checkedAt": "2026-12-22T12:45:31.921Z"
+      "checkedAt": "2026-12-23T12:23:10.268Z"
     },
     {
       "url": "https://globasket.com/wp-content/uploads/GLOBASKET2026_ENG.pdf",
@@ -301,25 +300,25 @@
       "status": 200,
       "hash": "75b37d1e77286cce",
       "changed": false,
-      "checkedAt": "2026-12-22T12:45:38.121Z"
+      "checkedAt": "2026-12-23T12:23:15.451Z"
     },
     {
       "url": "https://pirineosbasketcup.com/",
       "host": "pirineosbasketcup.com",
       "ok": true,
       "status": 200,
-      "hash": "7d666996a88eca95",
+      "hash": "6d52970f7e7430cd",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:37.909Z"
+      "checkedAt": "2026-12-23T12:23:17.291Z"
     },
     {
       "url": "https://www.eurobasketballcup.com/es/",
       "host": "eurobasketballcup.com",
       "ok": true,
       "status": 200,
-      "hash": "4e74a7a2bc1ba63f",
-      "changed": false,
-      "checkedAt": "2026-12-22T12:45:36.675Z"
+      "hash": "984ace212879735b",
+      "changed": true,
+      "checkedAt": "2026-12-23T12:23:14.337Z"
     },
     {
       "url": "https://www.castelldefels.org/es/actualidad/el-castell/noticias/gran-canaria-y-barca-campeones-torneo-internacional-fiba-cb-castelldefels",
@@ -328,97 +327,97 @@
       "status": 200,
       "hash": "4267a21d543c3b91",
       "changed": false,
-      "checkedAt": "2026-12-22T12:45:37.515Z"
+      "checkedAt": "2026-12-23T12:23:15.060Z"
     },
     {
       "url": "https://www.saintcharlesbasket.fr/articles/210514-tournoi-u11m1-a-coquelles",
       "host": "saintcharlesbasket.fr",
       "ok": true,
       "status": 200,
-      "hash": "de80649e0bd5f73b",
+      "hash": "8da082f04ee5dd06",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:37.685Z"
+      "checkedAt": "2026-12-23T12:23:15.673Z"
     },
     {
       "url": "https://www.parisworldgames.com/fr/sport-basket-2/",
       "host": "parisworldgames.com",
       "ok": true,
       "status": 200,
-      "hash": "b6afbdf27a02fe47",
-      "changed": false,
-      "checkedAt": "2026-12-22T12:45:37.157Z"
+      "hash": "9b1ba5af331ef351",
+      "changed": true,
+      "checkedAt": "2026-12-23T12:23:15.625Z"
     },
     {
       "url": "https://www.basketidf.com/final-four-dile-de-france-jeunes-2026-rendez-vous-a-cergy-pontoise-les-13-et-14-juin/",
       "host": "basketidf.com",
       "ok": true,
       "status": 200,
-      "hash": "482f33914989d6c1",
+      "hash": "4deb4240f20e1337",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:42.207Z"
+      "checkedAt": "2026-12-23T12:23:14.472Z"
     },
     {
       "url": "https://www.basketidf.com/challenge-benjamines-une-matinee-dediee-aux-jeunes-talents-a-paris/",
       "host": "basketidf.com",
       "ok": true,
       "status": 200,
-      "hash": "57af4b164df88512",
+      "hash": "14dfc30196fad1da",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:36.800Z"
+      "checkedAt": "2026-12-23T12:23:14.373Z"
     },
     {
       "url": "https://www.ville-bonneuil.fr/104-2626/agenda-du-moment/fiche/tournoi-les-princes-du-basket-u13-masculins.htm",
       "host": "ville-bonneuil.fr",
       "ok": true,
       "status": 200,
-      "hash": "ca4095978ccc2a80",
-      "changed": false,
-      "checkedAt": "2026-12-22T12:45:43.715Z"
+      "hash": "d9385d5640bd812f",
+      "changed": true,
+      "checkedAt": "2026-12-23T12:23:19.245Z"
     },
     {
       "url": "https://www.ville-bonneuil.fr/104-2631/agenda-du-moment/fiche/tournoi-les-princes-du-basket-u11-masculins.htm",
       "host": "ville-bonneuil.fr",
       "ok": true,
       "status": 200,
-      "hash": "4911c0fd4aca06cf",
-      "changed": false,
-      "checkedAt": "2026-12-22T12:45:44.288Z"
+      "hash": "669170bb00a1c75f",
+      "changed": true,
+      "checkedAt": "2026-12-23T12:23:18.667Z"
     },
     {
       "url": "https://www.helloasso.com/associations/viking-club-paris/evenements/basketball-tournois-basketball-allstar-6-juin-2026",
       "host": "helloasso.com",
       "ok": false,
       "status": 403,
-      "hash": "0bd79f771aa80336",
+      "hash": "d21c71d3a1f56acd",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:42.405Z"
+      "checkedAt": "2026-12-23T12:23:17.508Z"
     },
     {
       "url": "https://www.awbb.be/",
       "host": "awbb.be",
       "ok": true,
       "status": 200,
-      "hash": "9b919af7fe352bfc",
+      "hash": "07a68d79cb3f066f",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:44.635Z"
+      "checkedAt": "2026-12-23T12:23:19.484Z"
     },
     {
       "url": "https://www.basket-brabant.be/",
       "host": "basket-brabant.be",
       "ok": true,
       "status": 200,
-      "hash": "9b8c9f5fad8e7506",
+      "hash": "8545171e7faa513c",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:44.428Z"
+      "checkedAt": "2026-12-23T12:23:19.210Z"
     },
     {
       "url": "https://baskethainaut.be/",
       "host": "baskethainaut.be",
       "ok": true,
       "status": 200,
-      "hash": "62e895ed074fa798",
+      "hash": "f12583cfafb62344",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:49.152Z"
+      "checkedAt": "2026-12-23T12:23:28.365Z"
     },
     {
       "url": "https://www.cpliege.be/",
@@ -427,25 +426,25 @@
       "status": 200,
       "hash": "55a7cada90ab7199",
       "changed": false,
-      "checkedAt": "2026-12-22T12:45:43.614Z"
+      "checkedAt": "2026-12-23T12:23:18.461Z"
     },
     {
       "url": "https://www.basketlux.be/",
       "host": "basketlux.be",
       "ok": true,
       "status": 200,
-      "hash": "95f1cc131b2a5c02",
+      "hash": "60f2f8e5be60c00e",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:44.907Z"
+      "checkedAt": "2026-12-23T12:23:19.280Z"
     },
     {
       "url": "https://www.cpnamur.be/",
       "host": "cpnamur.be",
       "ok": true,
       "status": 200,
-      "hash": "9b43da9575f791bb",
+      "hash": "3e443ac188f5577a",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:50.803Z"
+      "checkedAt": "2026-12-23T12:23:29.544Z"
     },
     {
       "url": "https://www.basketbal.vlaanderen/activiteiten",
@@ -453,80 +452,80 @@
       "ok": true,
       "status": 200,
       "hash": "a63f6854683cd076",
-      "changed": true,
-      "checkedAt": "2026-12-22T12:45:50.761Z"
+      "changed": false,
+      "checkedAt": "2026-12-23T12:23:29.317Z"
     },
     {
       "url": "https://www.hautsdefrancebasketball.org/",
       "host": "hautsdefrancebasketball.org",
       "ok": true,
       "status": 200,
-      "hash": "c23d88639047bb6a",
+      "hash": "ad8f08c77eb3d6dc",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:50.740Z"
+      "checkedAt": "2026-12-23T12:23:28.993Z"
     },
     {
       "url": "https://competitions.ffbb.com/ligues/hdf/comites/0059",
       "host": "competitions.ffbb.com",
       "ok": false,
       "status": 403,
-      "hash": "0a13f3c6eb067afe",
+      "hash": "174397aae0d6eade",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:50.157Z"
+      "checkedAt": "2026-12-23T12:23:28.678Z"
     },
     {
       "url": "https://competitions.ffbb.com/ligues/hdf/comites/0062",
       "host": "competitions.ffbb.com",
       "ok": false,
       "status": 403,
-      "hash": "646d548e6403b502",
+      "hash": "50a51cead0275531",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:50.140Z"
+      "checkedAt": "2026-12-23T12:23:28.688Z"
     },
     {
       "url": "https://competitions.ffbb.com/ligues/hdf/comites/0002",
       "host": "competitions.ffbb.com",
       "ok": false,
       "status": 403,
-      "hash": "6516c276de4eeb2d",
+      "hash": "2c29cd8e399d2ad0",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:50.142Z"
+      "checkedAt": "2026-12-23T12:23:28.680Z"
     },
     {
       "url": "https://competitions.ffbb.com/ligues/hdf/comites/0060",
       "host": "competitions.ffbb.com",
       "ok": false,
       "status": 403,
-      "hash": "6d295a9998c03e0c",
+      "hash": "5e179602f8fcda36",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:50.147Z"
+      "checkedAt": "2026-12-23T12:23:28.667Z"
     },
     {
       "url": "https://competitions.ffbb.com/ligues/hdf/comites/0080",
       "host": "competitions.ffbb.com",
       "ok": false,
       "status": 403,
-      "hash": "ac4f7785bbb89e9c",
+      "hash": "79044b8159ec84ab",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:50.143Z"
+      "checkedAt": "2026-12-23T12:23:28.674Z"
     },
     {
       "url": "https://www.basketidf.com/",
       "host": "basketidf.com",
       "ok": true,
       "status": 200,
-      "hash": "32dbc2ed1d31158c",
+      "hash": "f0e66458b0b87091",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:51.020Z"
+      "checkedAt": "2026-12-23T12:23:29.642Z"
     },
     {
       "url": "https://competitions.ffbb.com/ligues/idf/comites/0075",
       "host": "competitions.ffbb.com",
       "ok": false,
       "status": 403,
-      "hash": "213c71104f614e83",
+      "hash": "2b35fb555476ec37",
       "changed": true,
-      "checkedAt": "2026-12-22T12:45:50.833Z"
+      "checkedAt": "2026-12-23T12:23:29.570Z"
     }
   ]
 }
